@@ -142,6 +142,8 @@ async def get_key_status():
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     print("\n===========================================================")
     print("💎 ROYAL HERITAGE JEWELLERS - INBOUND AI RECEPTIONIST 💎")
     print("💎 SHASHVAT JEWELS PVT LTD - INBOUND AI RECEPTIONIST 💎")
